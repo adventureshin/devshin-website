@@ -70,6 +70,7 @@ export const projects = [
 
 export const experience = [
   {
+    id: 'contents-technologies',
     company: 'Contents Technologies',
     role: 'Software Engineer',
     period: '2026.03 — 현재',
@@ -79,6 +80,7 @@ export const experience = [
     url: 'https://contentstech.com/',
   },
   {
+    id: 'freelance',
     company: '프리랜서',
     role: 'Full-stack Developer',
     period: '2025.12 — 2026.02',
@@ -86,6 +88,7 @@ export const experience = [
     details: ['Deco My Tree 서버 유지보수, DDoS 대응 및 RDS·Redis 용량 조정', 'Uphill의 React Native 앱·관리자 웹·FastAPI 서버 개발', 'React Native Bridge를 통한 Apple Pencil 풀이 기능 구현'],
   },
   {
+    id: 'unboxers',
     company: 'Unboxers',
     role: 'Co-founder & Backend Engineer',
     period: '2022.09 — 2024.09',
@@ -102,9 +105,9 @@ export const experience = [
 ];
 
 export const moreWork = [
-  { name: 'Concept', type: 'AI 프로필 생성 앱', image: 'concept.webp', description: '10만 명 이상이 이용한 서비스. AI 작업을 연결하는 비동기 처리 파이프라인과 인프라 개발.', stack: 'FastAPI · ECS · SQS · Terraform', url: 'https://apps.apple.com/kr/app/concept-ai-%ED%94%84%EB%A1%9C%ED%95%84-%EC%8A%A4%EB%83%85%EC%82%AC%EC%A7%84/id6470380557', linkLabel: 'App Store' },
-  { name: 'Uphill', type: '학생 문제 풀이 앱', image: 'uphill.webp', description: 'Apple Pencil 풀이 기능, 선생님용 관리자 웹, API 서버와 AWS 인프라를 함께 개발.', stack: 'React Native · React · FastAPI', url: 'https://apps.apple.com/kr/app/%EC%97%85%ED%9E%90/id6756876879', linkLabel: 'App Store' },
-  { name: '이등급 사관학원', type: '수학 학습 프로그램', image: 'inbrain.webp', description: '학생 실력에 따른 문제 선별 알고리즘, Django 웹 애플리케이션과 AWS 인프라 개발.', stack: 'Django · AWS' },
+  { id: 'concept', name: 'Concept', type: 'AI 프로필 생성 앱', image: 'concept.webp', description: '10만 명 이상이 이용한 서비스. AI 작업을 연결하는 비동기 처리 파이프라인과 인프라 개발.', stack: 'FastAPI · ECS · SQS · Terraform', url: 'https://apps.apple.com/kr/app/concept-ai-%ED%94%84%EB%A1%9C%ED%95%84-%EC%8A%A4%EB%83%85%EC%82%AC%EC%A7%84/id6470380557', linkLabel: 'App Store' },
+  { id: 'uphill', name: 'Uphill', type: '학생 문제 풀이 앱', image: 'uphill.webp', description: 'Apple Pencil 풀이 기능, 선생님용 관리자 웹, API 서버와 AWS 인프라를 함께 개발.', stack: 'React Native · React · FastAPI', url: 'https://apps.apple.com/kr/app/%EC%97%85%ED%9E%90/id6756876879', linkLabel: 'App Store' },
+  { id: 'inbrain', name: '이등급 사관학원', type: '수학 학습 프로그램', image: 'inbrain.webp', description: '학생 실력에 따른 문제 선별 알고리즘, Django 웹 애플리케이션과 AWS 인프라 개발.', stack: 'Django · AWS' },
 ];
 
 export const capabilities = [

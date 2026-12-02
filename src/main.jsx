@@ -4,6 +4,8 @@ import App from './App.jsx';
 import './index.css';
 
 const root = document.getElementById('root');
-const app = <React.StrictMode><App /></React.StrictMode>;
+const language = /^\/en\/?$/.test(window.location.pathname) ? 'en' : 'ko';
+document.documentElement.lang = language;
+const app = <React.StrictMode><App language={language} /></React.StrictMode>;
 if (root.hasChildNodes()) hydrateRoot(root, app);
 else createRoot(root).render(app);
