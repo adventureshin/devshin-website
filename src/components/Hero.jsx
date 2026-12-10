@@ -36,7 +36,10 @@ export default function Hero() {
           <div id="systems" className="hero-note">
             <span className="note-index">02 / SYSTEMS</span>
             <h2>{copy('회계 업무에 맞춘 AI 시스템.', 'AI systems for finance teams.')}</h2>
-            <p>{copy('민감한 회계 자료를 다룰 때는 로컬 LLM Model을 직접 운영해 사용했습니다. 사내 MCP로 회계법인의 재무실사를 지원하고, Finance AX에서는 재무팀이 AI와 함께 반복 업무를 자동화하는 도구를 만들 수 있게 했습니다.', 'For sensitive accounting work, I ran a self-hosted LLM. I also built an internal MCP server to support financial due diligence and developed Finance AX so finance staff could build tools with AI to automate recurring tasks.')}</p>
+            <p>{copy(
+              '사내 MCP로 회계법인의 재무실사를 지원했습니다. Finance AX에서는 재무팀이 AI와 함께 반복 업무를 자동화하는 도구를 만들 수 있게 했습니다. 민감한 회계 자료는 직접 운영하는 로컬 LLM Model로 처리했습니다. 통화와 회의 녹음은 전사해 사내 MCP에서 검색할 수 있게 했습니다.',
+              'I built an internal MCP server to support an accounting firm’s financial due diligence. With Finance AX, I helped finance staff build tools with AI to automate recurring tasks. I ran a self-hosted LLM for sensitive accounting work. I also made transcripts of calls and meetings searchable through our internal MCP server.'
+            )}</p>
           </div>
           <div className="notes-foot"><span>devshin.dev</span><span>Backend / Data / AI</span></div>
         </aside>
