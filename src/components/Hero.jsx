@@ -36,7 +36,7 @@ export default function Hero() {
           <div className="hero-note">
             <span className="note-index">02 / SYSTEMS</span>
             <h2>{copy('업무를 연결하는 시스템.', 'Tools for day-to-day work.')}</h2>
-            <p>{copy('재무팀이 직접 업무 도구를 만드는 플랫폼을 개발합니다. 외부 회계법인 실무자들이 재무실사 중 회계 원장과 음원 정산서를 직접 조회할 수 있도록 사내 MCP에 연결했습니다.', 'I build tools that let finance staff automate their own work. I also connected our ledgers and royalty statements to an internal MCP server so external accountants could query them directly during due diligence.')}</p>
+            <p>{copy('재무팀이 AI와 대화하며 업무 도구를 직접 만드는 플랫폼을 개발했습니다. 재무실사에서는 회계법인 실무자가 AI에 매출을 물어보고 근거 문서까지 확인할 수 있도록 사내 MCP를 구축했습니다.', 'I built a platform where finance staff create tools by describing their work to AI. For due diligence, I built an internal MCP server so accountants could ask AI about revenue and check the documents behind each figure.')}</p>
           </div>
           <div className="notes-foot"><span>devshin.dev</span><span>Backend / Data / AI</span></div>
         </aside>
