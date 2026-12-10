@@ -62,10 +62,11 @@ export const projectTranslations = {
 export const experienceTranslations = {
   'contents-technologies': {
     period: 'Mar 2026 — Present',
-    description: 'I build internal tools for the company and its subsidiaries, with a focus on data processing and search.',
-    details: [
-      'Build Rust backends and internal web applications in SolidJS',
-      'Develop tools for data collection and validation, document processing, and search',
+    description: 'I connect financial records across the company and its subsidiaries to support due diligence. I also build tools that let the finance team automate recurring work.',
+    workAreas: [
+      { title: 'Financial due diligence with an internal MCP server', text: 'I connected general ledgers and music royalty statements to an internal MCP server so users could look up revenue by track and month in chat and trace figures to source documents. I also analyzed how track revenue changed in the years after release. The external accountants conducting sell-side due diligence were the main users, and our finance team used it as well. The accountants credited the tool with helping them complete the engagement within a month.' },
+      { title: 'Finance automation', text: 'I built a Rust and SolidJS platform where finance staff can describe a tool to an AI assistant, preview it, and publish it after code review. I also automated a billing workflow that checks amounts on sales requests and issues tax invoices once the accounting entries are posted.' },
+      { title: 'Meeting recording and transcription', text: 'I integrated online meeting transcripts with our internal MCP server so staff can search past discussions. For in-person meetings, I’m preparing recorder setups for individual users and planning how to import recordings and transcripts with the appropriate access permissions.' },
     ],
   },
   freelance: {

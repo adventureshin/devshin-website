@@ -43,7 +43,17 @@ export default function Experience() {
                 </div>
                 <p className="experience-role">{item.role}</p>
                 <p className="experience-description"><AppMentions text={item.description} /></p>
-                <ul>{item.details.map((detail) => <li key={detail}><span><AppMentions text={detail} /></span></li>)}</ul>
+                {item.workAreas && (
+                  <div className="experience-work-areas">
+                    {item.workAreas.map(({ title, text }) => (
+                      <div key={title}>
+                        <h4>{title}</h4>
+                        <p>{text}</p>
+                      </div>
+                    ))}
+                  </div>
+                )}
+                {item.details && <ul>{item.details.map((detail) => <li key={detail}><span><AppMentions text={detail} /></span></li>)}</ul>}
                 {item.achievement && (
                   <div className="experience-achievement">
                     <p className="achievement-label">{copy('회사 성과', 'Company milestone')} / {item.achievement.date}</p>

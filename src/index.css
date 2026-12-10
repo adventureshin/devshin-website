@@ -170,6 +170,9 @@ ul, ol { padding: 0; list-style: none; }
 .experience-title .external-link { min-height: 28px; }
 .experience-role { color: var(--color-accent); font-size: 12px; font-weight: 500; margin-top: 10px; }
 .experience-description { margin-top: 20px; font-size: 13px; color: var(--color-muted); line-height: 1.9; }
+.experience-work-areas { display: grid; gap: 16px; margin-top: 20px; }
+.experience-work-areas h4 { font-size: 14px; font-weight: 600; }
+.experience-work-areas p { margin-top: 4px; font-size: 13px; line-height: 1.8; color: var(--color-muted); }
 .experience-content ul { display: grid; gap: 8px; margin-top: 16px; }
 .experience-content li { display: flex; align-items: baseline; gap: 8px; font-size: 12px; line-height: 1.8; color: var(--color-muted); }
 .experience-content li::before { content: ''; flex: 0 0 3px; width: 3px; height: 3px; border-radius: 50%; background: var(--color-muted); }
