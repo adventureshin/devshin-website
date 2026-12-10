@@ -65,7 +65,7 @@ export const experienceTranslations = {
     description: 'I connect financial records across the company and its subsidiaries to support due diligence. I also build tools that let the finance team automate recurring work.',
     workAreas: [
       { title: 'Financial due diligence with an internal MCP server', text: 'I built an MCP server that made the company’s extensive data accessible to AI tools, supporting an external accounting firm’s financial due diligence and valuation work.' },
-      { title: 'Finance automation (Finance AX)', text: 'I built a Rust and SolidJS platform where finance staff describe a recurring task in their own words and AI builds a working draft of a web tool. Staff can try it in a preview, ask the AI for changes, and share it with their team after code review. I also automated a billing workflow that checks amounts on sales requests and issues tax invoices once the accounting entries are posted.' },
+      { title: 'Finance automation (Finance AX)', text: 'I built Finance AX so finance staff can create tools for recurring tasks by working with AI. The AI keeps track of each employee’s work to suggest next steps and reviews their tools for security issues before they share them with the team.' },
       { title: 'Meeting recording and transcription', text: 'I integrated online meeting transcripts with our internal MCP server so staff can search past discussions. For in-person meetings, I’m preparing recorder setups for individual users and planning how to import recordings and transcripts with the appropriate access permissions.' },
     ],
   },
