@@ -33,10 +33,10 @@ export default function Hero() {
               'As a co-founder of Unboxers, I led backend development for Deco My Tree and HYPE. We built and launched each app within a month.'
             )} /></p>
           </div>
-          <div className="hero-note">
+          <div id="systems" className="hero-note">
             <span className="note-index">02 / SYSTEMS</span>
-            <h2>{copy('업무를 연결하는 시스템.', 'Tools for day-to-day work.')}</h2>
-            <p>{copy('재무팀이 AI와 대화하며 업무 도구를 직접 만드는 플랫폼을 개발했습니다. 재무실사에서는 회계법인 실무자가 AI에 매출을 물어보고 근거 문서까지 확인할 수 있도록 사내 MCP를 구축했습니다.', 'I built a platform where finance staff create tools by describing their work to AI. For due diligence, I built an internal MCP server so accountants could ask AI about revenue and check the documents behind each figure.')}</p>
+            <h2>{copy('회계 업무에 맞춘 AI 시스템.', 'AI systems for finance teams.')}</h2>
+            <p>{copy('민감한 회계 자료를 다룰 때는 로컬 LLM Model을 직접 운영해 사용했습니다. 사내 MCP로 회계법인의 재무실사를 지원하고, Finance AX에서는 재무팀이 AI와 함께 반복 업무를 자동화하는 도구를 만들 수 있게 했습니다.', 'For sensitive accounting work, I ran a self-hosted LLM. I also built an internal MCP server to support financial due diligence and developed Finance AX so finance staff could build tools with AI to automate recurring tasks.')}</p>
           </div>
           <div className="notes-foot"><span>devshin.dev</span><span>Backend / Data / AI</span></div>
         </aside>

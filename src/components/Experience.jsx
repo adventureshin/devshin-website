@@ -45,8 +45,8 @@ export default function Experience() {
                 <p className="experience-description"><AppMentions text={item.description} /></p>
                 {item.workAreas && (
                   <div className="experience-work-areas">
-                    {item.workAreas.map(({ title, text }) => (
-                      <div key={title}>
+                    {item.workAreas.map(({ id, title, text }) => (
+                      <div key={title} id={id}>
                         <h4>{title}</h4>
                         <p>{text}</p>
                       </div>
